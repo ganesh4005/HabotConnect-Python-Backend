@@ -1,0 +1,7 @@
+Django==5.2.5
+djangorestframework==3.16.1
+mysqlclient==2.2.7
+requests==2.32.4
+python-dotenv==1.1.1
+pytest==8.4.1
+pytest-django==4.11.1
