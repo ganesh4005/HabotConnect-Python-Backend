@@ -42,8 +42,8 @@ jobs:
         env:
           DB_ENGINE: django.db.backends.mysql
           DB_NAME: habot_test
-          DB_USER: habot
-          DB_PASSWORD: habot_password
+          DB_USER: root
+          DB_PASSWORD: root_password
           DB_HOST: 127.0.0.1
           DB_PORT: 3306
         run: python manage.py migrate --noinput
@@ -52,8 +52,8 @@ jobs:
         env:
           DB_ENGINE: django.db.backends.mysql
           DB_NAME: habot_test
-          DB_USER: habot
-          DB_PASSWORD: habot_password
+          DB_USER: root
+          DB_PASSWORD: root_password
           DB_HOST: 127.0.0.1
           DB_PORT: 3306
         run: pytest -q
